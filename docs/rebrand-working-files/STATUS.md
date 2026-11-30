@@ -80,10 +80,7 @@ Left open by the audit:
 
 ## Waiting on the owner
 
-See the decision checklist in the session summary (prices carried over from
-the old calculator, implementation fee scope, sales tax filing add-on,
-Discovery Call length, privacy policy legal review, vision statement, team
-bios and titles, blog edits and the draft tax post, production domain).
+See the numbered list of open questions in `docs/HANDOFF.md`.
 
 ## Not verifiable from the build environment
 
