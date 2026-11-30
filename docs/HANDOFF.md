@@ -140,8 +140,10 @@ statements in the copy (see `docs/rebrand-working-files/STATUS.md`).
   `docs/rebrand-working-files/style/style-reference-hand-inked.jpg`.
 - They were generated with Higgsfield (`gpt_image_2_6` for images, `kling3_0_turbo`
   for video loops) and cut out with `docs/rebrand-working-files/tools/cutout.py`.
-  The exact prompts were not saved. To add pictures, use the reference image
-  and the brief, then add them to `src/content/art.ts`.
+  The exact prompts, recovered from the Higgsfield history, are in
+  `docs/rebrand-working-files/style/higgsfield-prompts.md`. To add pictures,
+  attach the reference image to a "New spot illustration" or "New scene" prompt
+  from that file, then add the result to `src/content/art.ts`.
 - Unused pictures: `spot-billing`, `step-bill`.
 
 ## Not verified from the build environment
