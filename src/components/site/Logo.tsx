@@ -6,15 +6,13 @@ import { cn } from "@/lib/cn";
 import { useEyeTracking } from "@/components/motion/useEyeTracking";
 import { EyeMark, LogoArt } from "./LogoArt";
 
-/** The ForEyes Books & Billing logo. The eye follows the pointer. */
+/** The ForEyes Solutions logo. The eye follows the pointer. */
 export function Logo({
   tone = "ink",
-  variant = "full",
   className,
   href = "/",
 }: {
   tone?: "ink" | "light";
-  variant?: "full" | "wordmark";
   className?: string;
   href?: string | null;
 }) {
@@ -23,7 +21,6 @@ export function Logo({
   const art = (
     <LogoArt
       tone={tone}
-      variant={variant}
       irisRef={irisRef}
       className="h-full w-auto overflow-visible"
     />
@@ -32,7 +29,7 @@ export function Logo({
   return (
     <Link
       href={href}
-      aria-label="ForEyes Books & Billing, home"
+      aria-label="ForEyes Solutions, home"
       className={cn("block shrink-0", className)}
     >
       {art}
